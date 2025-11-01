@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href="style.css">
+    <title>Карточки товаров в разных стилях</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Карточка 1 -->
+        <div class="card1">
+            <h2 class="card1-title">СМАРТФОН LG V30+ Moroccan Blue</h2>
+
+            <div class="checkerboard-pattern"></div>
+            <div class="checkerboard-pattern2"></div>
+            <div class="card1-bgbox">
+                <img class="card1-img" src="img/phone.png">
+            </div>
+
+            
+            <div class="card1-text">
+                6" Смартфон LG U3D-128 ГБ (V30+) Фиолетовый - 8 х 2,45 ГГц, 4 ГБ, 2 SIM, OLED, 2880х1440, 16+13 Мп, 4G (LTE),3300 мА*ч, NFS
+            </div>
+
+            <div style="background:white;padding: 5px;display:grid; justify-content: center;justify-items: center;">
+            <h3 class="btn1">КУПИТЬ</h3>
+            <a href="https://www.ozon.ru/product/lg-smartfon-v30-v30-4-128-gb-fioletovyy-2483287964/?at=ywtAZg78vsqLyG6Xc3lQPoruDvnn44SkVE2r7TVlllB1" class="card1-link">ССЫЛКА</a>
+            </div>
+
+            
+            <div class="checkerboard-pattern"></div>
+            <div class="checkerboard-pattern2"></div>
+        </div>
+        
+        <!-- Карточка 2 -->
+        <div class="card2">
+            <h2 class="card2-title">Смартфон LG V30+ Moroccan Blue</h2>
+            <img class="card2-img" src="img/phone.png">
+            <div class="card2-text">
+                6" Смартфон LG V30+ 128 ГБ (V30+) фиолетовый - 8 х 2,45 ГГц, 4 ГБ, 2 SIM, OLED, 2880х1440, 16+13 Мп, 4G (LTE),3300 мА*ч, NFS
+            </div>
+
+            <div style="display:flex; justify-content: center;">
+                <h3 class="btn2">КУПИТЬ</h3>
+                <img class="card2-img2" src="img/qr.png">
+            </div>
+        </div>
+        
+        <!-- Карточка 3 -->
+        <div class="card3">
+            <h2 class="card3-title">Смартфон LG V30+ Moroccan Blue</h2>
+
+            <div class="card3-image-container">
+                <div style="position: relative;filter:drop-shadow(4px 4px #000000)drop-shadow(0px 2px #000000)drop-shadow(0px -2px #000000)drop-shadow(2px 0px #000000)drop-shadow(-2px 0px #000000);">
+                <div class="card3-bgbox"></div>
+                </div>
+                <img class="card3-img" src="img/phone.png" alt="Смартфон LG V30+">
+            </div>
+
+            <div style="background: rgba(255, 255, 255,0.85);padding: 5px;outline: 2px solid #000; box-shadow: 4px 4px #000000;">
+            <a class="card3-text">6" Смартфон LG V30+ 128 ГБ (V30+) фиолетовый - 8 х 2,45 ГГц, 4 ГБ, 2 SIM,OLED, 2880х1440,16+13 Мп, 4G (LTE), 3300 мА*ч, NFS</a> 
+            </div>
+
+            <a class="btn3">Купить</a>
+            <div style="filter: drop-shadow( 4px 4px #000000)drop-shadow(0px 1px #000000)drop-shadow(0px -1px #000000)drop-shadow(1px 0px #000000)drop-shadow(-1px 0px #000000);">
+            <div class="link-star">
+                <a href="https://www.ozon.ru/product/lg-smartfon-v30-v30-4-128-gb-fioletovyy-2483287964/?at=ywtAZg78vsqLyG6Xc3lQPoruDvnn44SkVE2r7TVlllB1" class="card3-link">Ссылка</a>
+        
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Добавляем интерактивность кнопкам
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                const cardTitle = this.closest('.card').querySelector('.card-title').textContent;
+                alert(`Товар "${cardTitle}" добавлен в корзину!`);
+            });
+        });
+        
+        document.querySelectorAll('.card-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const cardTitle = this.closest('.card').querySelector('.card-title').textContent;
+                alert(`Переход к покупке товара "${cardTitle}"!`);
+            });
+        });
+    </script>
+</body>
+</html>
